@@ -1,5 +1,5 @@
 [Read QR Code Content]
-`
+```
 public static String readQRCode(String filePath, String charset, Map hintMap) throws FileNotFoundException, IOException, NotFoundException {
     BinaryBitmap binaryBitmap = new BinaryBitmap(new HybridBinarizer(
             new BufferedImageLuminanceSource(
@@ -8,4 +8,4 @@ public static String readQRCode(String filePath, String charset, Map hintMap) th
             hintMap);
     return qrCodeResult.getText();
 }
-`
+```
